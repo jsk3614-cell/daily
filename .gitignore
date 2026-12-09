@@ -4,6 +4,7 @@ node_modules/
 .expo-build-check-ios/
 .expo-build-check-all/
 .expo-build-check-*/
+tmp/
 /.gradle/
 dist/
 *.keystore
